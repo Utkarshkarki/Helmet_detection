@@ -143,7 +143,5 @@ yolo/
 - YOLOv8 by Ultralytics
 - OpenCV for video processing
 
-## License
 
-This project is for educational and commercial use.
 
